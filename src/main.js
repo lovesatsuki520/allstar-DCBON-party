@@ -1,4 +1,3 @@
-import './styles/p5.css';
 import { createInitialGameState, MAX_STAGE } from './core/GameState.js';
 import {
   BattleEngine,
